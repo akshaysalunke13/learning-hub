@@ -1,6 +1,110 @@
 [
   {
     "type": "article",
+    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+    "desc": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-11-24",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
+  },
+  {
+    "type": "article",
+    "title": "Searching for distant planets with Astra",
+    "desc": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-11-24",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/index/searching-for-distant-planets-with-astra"
+  },
+  {
+    "type": "article",
+    "title": "How Intentful uses dots to make more time for growth",
+    "desc": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-11-24",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/business/customer-stories/intentful-dots"
+  },
+  {
+    "type": "article",
+    "title": "How iFood scales coding agents across 15,000 repositories",
+    "desc": "",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-11-24",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/business/customer-stories/ifood"
+  },
+  {
+    "type": "article",
+    "title": "Clay helps sales teams win with Codex and ChatGPT",
+    "desc": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-11-24",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/business/customer-stories/clay-plugins-openai"
+  },
+  {
+    "type": "article",
+    "title": "OpenAI and Cisco introduce Shirudo",
+    "desc": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-11-23",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/index/introducing-shirudo"
+  },
+  {
+    "type": "article",
+    "title": "Connected intelligence for in-house legal",
+    "desc": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside co",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-11-23",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal"
+  },
+  {
+    "type": "article",
+    "title": "Richpanel helps companies automate 50% of support in 30 days",
+    "desc": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-11-23",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support"
+  },
+  {
+    "type": "article",
     "title": "Perplexity and Intelligence",
     "desc": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
     "author": "OpenAI",
@@ -66,19 +170,6 @@
   },
   {
     "type": "article",
-    "title": "Deploying Daybreak Red",
-    "desc": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-11-19",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/business/learn/deploying-daybreak-red"
-  },
-  {
-    "type": "article",
     "title": "See PR scans in action",
     "desc": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
     "author": "OpenAI",
@@ -92,8 +183,8 @@
   },
   {
     "type": "article",
-    "title": "Get started with Daybreak Blue",
-    "desc": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
+    "title": "Deploying Daybreak Red",
+    "desc": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
     "author": "OpenAI",
     "role": "News",
     "date": "2026-11-19",
@@ -101,7 +192,7 @@
     "tags": [
       "OpenAI News"
     ],
-    "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo"
+    "url": "https://openai.com/business/learn/deploying-daybreak-red"
   },
   {
     "type": "article",
@@ -118,6 +209,19 @@
   },
   {
     "type": "article",
+    "title": "Get started with Daybreak Blue",
+    "desc": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-11-19",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo"
+  },
+  {
+    "type": "article",
     "title": "The Silent Consensus",
     "desc": "Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions.",
     "author": "OpenAI",
@@ -131,19 +235,6 @@
   },
   {
     "type": "article",
-    "title": "Research acceleration: The jagged frontier",
-    "desc": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-11-18",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/index/research-acceleration-jagged-frontier"
-  },
-  {
-    "type": "article",
     "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
     "desc": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.",
     "author": "OpenAI",
@@ -154,6 +245,19 @@
       "OpenAI News"
     ],
     "url": "https://openai.com/business/customer-stories/sumitomo-life"
+  },
+  {
+    "type": "article",
+    "title": "Research acceleration: The jagged frontier",
+    "desc": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-11-18",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/index/research-acceleration-jagged-frontier"
   },
   {
     "type": "article",
@@ -183,19 +287,6 @@
   },
   {
     "type": "article",
-    "title": "Advancing chip design with OpenAI models",
-    "desc": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-11-18",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/index/advancing-chip-design-with-our-models"
-  },
-  {
-    "type": "article",
     "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
     "desc": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
     "author": "OpenAI",
@@ -206,6 +297,19 @@
       "OpenAI News"
     ],
     "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership"
+  },
+  {
+    "type": "article",
+    "title": "Advancing chip design with OpenAI models",
+    "desc": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-11-18",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/index/advancing-chip-design-with-our-models"
   },
   {
     "type": "article",
@@ -258,109 +362,5 @@
       "OpenAI News"
     ],
     "url": "https://openai.com/index/introducing-openai-for-chile"
-  },
-  {
-    "type": "article",
-    "title": "Astra for Law leads in legal intelligence",
-    "desc": "Astra for Law ranked first in a launch evaluation spanning 24 areas of law. Every ChatGPT Enterprise customer can now request access.",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-11-17",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/index/astra-law-6-2"
-  },
-  {
-    "type": "article",
-    "title": "Broadening access to AI for scientists",
-    "desc": "We’re expanding our ChatGPT for Academic Researchers program to offer 200,000 researchers worldwide free access to our frontier models.",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-11-16",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers"
-  },
-  {
-    "type": "article",
-    "title": "Strengthening the fight against online child sexual abuse with new tools and support",
-    "desc": "New tools, practical guidance, and partnerships will help prevent, detect and respond to online child sexual exploitation and abuse.",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-11-16",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/index/strengthening-online-child-safety"
-  },
-  {
-    "type": "article",
-    "title": "Science at the Frontier: How scientists use ChatGPT",
-    "desc": "Explore how more than 1,800 scientists use ChatGPT in research. See findings on daily workflows, reported productivity, and expectations for discovery.",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-11-16",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/index/science-at-the-frontier"
-  },
-  {
-    "type": "article",
-    "title": "How Revolut raises ambition without lowering the bar",
-    "desc": "Discover how Revolut uses OpenAI models and Codex to cut coding time by 30–60%, scale financial crime investigations, and innovate without compromising security.",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-11-16",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/business/customer-stories/revolut"
-  },
-  {
-    "type": "article",
-    "title": "LVMH’s Media Division announces strategic partnership with OpenAI",
-    "desc": "LVMH’s Media Division and OpenAI announce a partnership to support journalism with AI and make its publications more accessible through ChatGPT.",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-11-16",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/index/lvmh-media-division-partnership"
-  },
-  {
-    "type": "article",
-    "title": "Our first phase of embedded assessments",
-    "desc": "OpenAI begins embedded assessments with Apollo Research, METR, and Transluce, and Goodfire to independently evaluate model alignment, safeguards, and monitoring systems.",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-11-16",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/index/our-first-phase-of-embedded-assessments"
-  },
-  {
-    "type": "article",
-    "title": "More ways to move care forward with ChatGPT for Healthcare",
-    "desc": "Introducing computer-use agents, improved clinical answers, and new healthcare plugins that work across healthcare software to get real work done.",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-11-16",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare"
   }
 ]
