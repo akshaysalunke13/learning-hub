@@ -1,6 +1,227 @@
 [
   {
     "type": "article",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "desc": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-12-05",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+  },
+  {
+    "type": "article",
+    "title": "Expanding AI access for California’s public servants",
+    "desc": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-12-04",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/index/expanding-ai-access-california-government"
+  },
+  {
+    "type": "article",
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "desc": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-12-04",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+  },
+  {
+    "type": "article",
+    "title": "How we measure alignment",
+    "desc": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-12-03",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/index/how-we-measure-alignment"
+  },
+  {
+    "type": "article",
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "desc": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-12-03",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/business/customer-stories/intuit"
+  },
+  {
+    "type": "article",
+    "title": "Pillsbury is rethinking access to its collective legal knowledge",
+    "desc": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-12-03",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/business/customer-stories/pillsbury"
+  },
+  {
+    "type": "article",
+    "title": "The demand for frontier intelligence",
+    "desc": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-12-02",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/index/the-demand-for-frontier-intelligence"
+  },
+  {
+    "type": "article",
+    "title": "How Leave a Nest’s CIO caught an outdated slide with his dot",
+    "desc": "The day before a seminar, George Yoshida’s dot spotted an outdated slide. The CIO of Leave a Nest shares how his dot also helps him handle IT requests in Slack.",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-12-02",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/business/customer-stories/leave-a-nest"
+  },
+  {
+    "type": "article",
+    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+    "desc": "OpenAI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to ChatGPT and dots through the updated plugin.",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-12-02",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/index/expanding-our-salesforce-partnership"
+  },
+  {
+    "type": "article",
+    "title": "Joint statement on transition to post-quantum cryptography",
+    "desc": "Amazon, Anthropic, Apple, Cloudflare, Google, Meta, Microsoft, OpenAI, and Oracle back the U.S. call for faster adoption of NIST’s post-quantum cryptography standards.",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-12-02",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/index/joint-statement-post-quantum-cryptography"
+  },
+  {
+    "type": "article",
+    "title": "How GoDaddy brings OpenAI Daybreak into everyday security work",
+    "desc": "GoDaddy uses OpenAI Daybreak to accelerate code review and vulnerability triage, strengthen red teaming, and integrate security testing into product development.",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-12-02",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/business/customer-stories/godaddy"
+  },
+  {
+    "type": "article",
+    "title": "Momentic builds software tests that adapt as products change",
+    "desc": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-12-02",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/business/customer-stories/momentic"
+  },
+  {
+    "type": "article",
+    "title": "Bringing dots to more people in ChatGPT",
+    "desc": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-12-02",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+  },
+  {
+    "type": "article",
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "desc": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-12-01",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/index/openai-aws-reinvent-2026"
+  },
+  {
+    "type": "article",
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "desc": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-11-30",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/business/customer-stories/netomi-2026"
+  },
+  {
+    "type": "article",
+    "title": "People must remain in control of the future",
+    "desc": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-11-30",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
+  },
+  {
+    "type": "article",
+    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
+    "desc": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-11-30",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/business/customer-stories/smart-biz-it-dots"
+  },
+  {
+    "type": "article",
     "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
     "desc": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
     "author": "OpenAI",
@@ -27,19 +248,6 @@
   },
   {
     "type": "article",
-    "title": "How Intentful uses dots to make more time for growth",
-    "desc": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-11-24",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/business/customer-stories/intentful-dots"
-  },
-  {
-    "type": "article",
     "title": "How iFood scales coding agents across 15,000 repositories",
     "desc": "",
     "author": "OpenAI",
@@ -63,6 +271,19 @@
       "OpenAI News"
     ],
     "url": "https://openai.com/business/customer-stories/clay-plugins-openai"
+  },
+  {
+    "type": "article",
+    "title": "How Intentful uses dots to make more time for growth",
+    "desc": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-11-24",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/business/customer-stories/intentful-dots"
   },
   {
     "type": "article",
@@ -141,226 +362,5 @@
       "OpenAI News"
     ],
     "url": "https://openai.com/business/customer-stories/hebbia"
-  },
-  {
-    "type": "article",
-    "title": "Can AI help scientists identify promising drug candidates?",
-    "desc": "MedChemBench evaluates how well AI models interpret molecular structures, reason from experimental evidence, and select compounds in early drug discovery.",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-11-20",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/index/introducing-medchembench"
-  },
-  {
-    "type": "article",
-    "title": "How OpenAI’s Performance Factory keeps ChatGPT fast",
-    "desc": "Learn how OpenAI built the Performance Factory, a system of Codex-powered workflows that finds and fixes performance issues to help keep ChatGPT fast.",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-11-19",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast"
-  },
-  {
-    "type": "article",
-    "title": "See PR scans in action",
-    "desc": "Watch a walkthrough of PR scans and see how the presenter reviews scan results in a pull request workflow.",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-11-19",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/business/learn/pr-scans-demo"
-  },
-  {
-    "type": "article",
-    "title": "Deploying Daybreak Red",
-    "desc": "Explore a reference architecture for supervised security investigations with Daybreak Red, including safety controls, setup, and monitoring.",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-11-19",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/business/learn/deploying-daybreak-red"
-  },
-  {
-    "type": "article",
-    "title": "Explore the Codex Security Plugin",
-    "desc": "Watch a demo of the Codex Security Plugin and see the workflow in action, from getting started to reviewing the results shown in the recording.",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-11-19",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/business/learn/codex-security-plugin-demo"
-  },
-  {
-    "type": "article",
-    "title": "Get started with Daybreak Blue",
-    "desc": "Watch a walkthrough of onboarding to Daybreak Blue, with a closer look at the setup experience and how to get started.",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-11-19",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/business/learn/daybreak-blue-onboarding-demo"
-  },
-  {
-    "type": "article",
-    "title": "The Silent Consensus",
-    "desc": "Dean Ball, Head of Strategic Futures at OpenAI, examines how more capable AI could reshape society and how people can retain control of their institutions.",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-11-18",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/index/the-silent-consensus"
-  },
-  {
-    "type": "article",
-    "title": "How Sumitomo Life’s leaders helped teams adopt ChatGPT Enterprise",
-    "desc": "Sumitomo Life uses ChatGPT Enterprise to research insurers, prepare proposals, and draft code for investment analysis. Early use by executives helped drive adoption.",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-11-18",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/business/customer-stories/sumitomo-life"
-  },
-  {
-    "type": "article",
-    "title": "Research acceleration: The jagged frontier",
-    "desc": "OpenAI measures how coding agents are accelerating AI research, where their performance remains uneven, and what this signals about recursive self-improvement.",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-11-18",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/index/research-acceleration-jagged-frontier"
-  },
-  {
-    "type": "article",
-    "title": "Inside the Codex sandbox",
-    "desc": "See how Codex runs commands on your machine while enforcing the filesystem and network limits you control across macOS, Linux, and Windows.",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-11-18",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/index/inside-the-codex-sandbox"
-  },
-  {
-    "type": "article",
-    "title": "Managing frontier AI risk: From training to deployment",
-    "desc": "OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring.",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-11-18",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/index/managing-frontier-ai-risk"
-  },
-  {
-    "type": "article",
-    "title": "Le Groupe Figaro and OpenAI partner to bring Le Figaro journalism to ChatGPT",
-    "desc": "Le Groupe Figaro and OpenAI partner to bring Le Figaro’s journalism to ChatGPT through summaries and excerpts, with links to original stories.",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-11-18",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership"
-  },
-  {
-    "type": "article",
-    "title": "Advancing chip design with OpenAI models",
-    "desc": "OpenAI models optimized circuits used in Jalapeño silicon and improved RISC‑V core designs, showing progress in AI-assisted chip design with GPT‑6 Astra.",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-11-18",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/index/advancing-chip-design-with-our-models"
-  },
-  {
-    "type": "article",
-    "title": "Introducing GPT-6.2 Astra and Sol",
-    "desc": "Introducing GPT‑6.2 Astra and Sol, with better professional outputs, coding, computer use, and efficiency at lower cost across ChatGPT Work, Codex, and the API.",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-11-17",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol"
-  },
-  {
-    "type": "article",
-    "title": "Strengthening NATO and allied cyber defenses with AI",
-    "desc": "How OpenAI is working with NATO and allied cyber agencies to help trusted defenders find vulnerabilities, test fixes and protect essential systems.",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-11-17",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai"
-  },
-  {
-    "type": "article",
-    "title": "Introducing ChatGPT for Sales",
-    "desc": "Explore the new Sales plugin and 30+ new and expanded partner plugins in ChatGPT to research prospects, prepare pitches, update your CRM, and move deals forward.",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-11-17",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/index/introducing-chatgpt-for-sales"
-  },
-  {
-    "type": "article",
-    "title": "Introducing OpenAI for Chile",
-    "desc": "OpenAI and the Government of Chile are partnering to support responsible AI adoption, build public-sector skills and help local startups develop AI applications.",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-11-17",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/index/introducing-openai-for-chile"
   }
 ]

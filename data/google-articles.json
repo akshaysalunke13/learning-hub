@@ -1,6 +1,45 @@
 [
   {
     "type": "article",
+    "title": "Longitudinal simulations for evaluating AI health agents",
+    "desc": "Testing personal AI agents across simulated weeks and months with stateful simulated users and agentic judges.<br>Meta description: Learn how we evaluate personal AI health agents across simulated weeks and months using virtual clocks, stateful simulated personas, and code-blind agentic judges.",
+    "author": "Google for Developers",
+    "role": "Developers Blog",
+    "date": "2026-12-07",
+    "dateApproximate": false,
+    "tags": [
+      "Google for Developers Blog"
+    ],
+    "url": "https://developers.googleblog.com/evaluating-personal-ai-agents-with-longitudinal-simulation/"
+  },
+  {
+    "type": "article",
+    "title": "Catch token misuse with Agent Anomaly Detection",
+    "desc": "This post introduces the Token Misuse detector in Agent Anomaly Detection, designed to identify runaway AI agent token waste without flagging legitimate power users. It details three common abuse patterns—token spikes, recursive meta-summaries, and infinite loops—and explains how a two-stage statistical and LLM-based analysis pipeline separates intent from total token volume. Evaluation on simulated document-review traffic demonstrated recall increasing from 29% to 76% and precision reaching 98% with zero false positives on heavy, honest workflows.",
+    "author": "Google for Developers",
+    "role": "Developers Blog",
+    "date": "2026-12-03",
+    "dateApproximate": false,
+    "tags": [
+      "Google for Developers Blog"
+    ],
+    "url": "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/"
+  },
+  {
+    "type": "article",
+    "title": "Bringing Google Antigravity to Your Eclipse IDE!",
+    "desc": "Google Antigravity is now available on the Eclipse Marketplace, bringing autonomous Gemini-powered AI agents directly into your enterprise Eclipse workspace. The extension integrates with native Eclipse features like the Compare editor and terminal command buffers to support Java, C/C++, and cloud backend workflows. Developers can leverage intelligent agent orchestration and background sandboxes while maintaining strict workspace trust controls and protecting uncommitted changes.",
+    "author": "Google for Developers",
+    "role": "Developers Blog",
+    "date": "2026-12-03",
+    "dateApproximate": false,
+    "tags": [
+      "Google for Developers Blog"
+    ],
+    "url": "https://developers.googleblog.com/bringing-google-antigravity-to-your-eclipse-ide/"
+  },
+  {
+    "type": "article",
     "title": "Benchmarking MoE Training on Ironwood, Part 1: Scaling to 8K Chips",
     "desc": "This blog post details how to benchmark and scale large Mixture-of-Experts (MoE) models like DeepSeek-V3 up to 8,192 Ironwood chips using MaxText and JAX. It highlights developer strategies such as combining heavy Fully Sharded Data Parallelism (FSDP) with Expert Parallelism (EP), integrating FP8 quantization to slash communication overhead, and applying custom kernel optimizations like GMM v2 and splash attention to maximize training efficiency.",
     "author": "Google for Developers",
@@ -53,19 +92,6 @@
   },
   {
     "type": "article",
-    "title": "How to handle user, connector, and agent auth in Gemini Enterprise with a custom UI",
-    "desc": "When building a custom enterprise UI on top of Gemini Enterprise's :streamAssist API, developers must manually implement three core authentication layers. These include authenticating users or workloads via Google Identity or Workforce/Workload Identity Federation, managing third-party 3-legged OAuth (3LO) for Federated Connectors through the Keystore, and configuring on-demand per-tool OAuth for custom ADK agents using Vertex AI Agent Engine and GCP Auth Manager.",
-    "author": "Google for Developers",
-    "role": "Developers Blog",
-    "date": "2026-11-20",
-    "dateApproximate": false,
-    "tags": [
-      "Google for Developers Blog"
-    ],
-    "url": "https://developers.googleblog.com/how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise-with-a-custom-ui/"
-  },
-  {
-    "type": "article",
     "title": "How to securely connect internal Cloud Run MCP servers to Gemini Enterprise",
     "desc": "How to connect Gemini Enterprise privately to internal StreamableHTTP MCP servers on Cloud Run using Egress Agent Gateway, Private Service Connect, FQDN-scoped Private Cloud DNS, and dual-header OAuth 2.0 authentication.",
     "author": "Google for Developers",
@@ -76,6 +102,19 @@
       "Google for Developers Blog"
     ],
     "url": "https://developers.googleblog.com/how-to-securely-connect-internal-cloud-run-mcp-servers-to-gemini-enterprise/"
+  },
+  {
+    "type": "article",
+    "title": "How to handle user, connector, and agent auth in Gemini Enterprise with a custom UI",
+    "desc": "When building a custom enterprise UI on top of Gemini Enterprise's :streamAssist API, developers must manually implement three core authentication layers. These include authenticating users or workloads via Google Identity or Workforce/Workload Identity Federation, managing third-party 3-legged OAuth (3LO) for Federated Connectors through the Keystore, and configuring on-demand per-tool OAuth for custom ADK agents using Vertex AI Agent Engine and GCP Auth Manager.",
+    "author": "Google for Developers",
+    "role": "Developers Blog",
+    "date": "2026-11-20",
+    "dateApproximate": false,
+    "tags": [
+      "Google for Developers Blog"
+    ],
+    "url": "https://developers.googleblog.com/how-to-handle-user-connector-and-agent-auth-in-gemini-enterprise-with-a-custom-ui/"
   },
   {
     "type": "article",
@@ -180,70 +219,5 @@
       "Google for Developers Blog"
     ],
     "url": "https://developers.googleblog.com/tpu-model-design-considerations-and-optimization-guide/"
-  },
-  {
-    "type": "article",
-    "title": "Unlocking Stable On-Policy RL on TPU with Bitwise-Zero Train–Inference Mismatch",
-    "desc": "How we eliminated floating-point train–inference logprob drift for on-policy LLM reinforcement learning across 64 Cloud TPU v5p chips using a generalizable four-part JAX and Pallas recipe in Tunix.",
-    "author": "Google for Developers",
-    "role": "Developers Blog",
-    "date": "2026-11-16",
-    "dateApproximate": false,
-    "tags": [
-      "Google for Developers Blog"
-    ],
-    "url": "https://developers.googleblog.com/unlocking-stable-on-policy-rl-on-tpu-with-bitwise-zero-traininference-mismatch/"
-  },
-  {
-    "type": "article",
-    "title": "Catch Go bugs that fuzzing misses with Gemini and a constraint solver",
-    "desc": "How pairing Go's surviving compiler bounds-check traps with Gemini 4 Argon and the Z3 constraint solver catches latent out-of-bounds panics in Go code and uncovers a slice-capacity blind spot in go test -fuzz.",
-    "author": "Google for Developers",
-    "role": "Developers Blog",
-    "date": "2026-11-12",
-    "dateApproximate": false,
-    "tags": [
-      "Google for Developers Blog"
-    ],
-    "url": "https://developers.googleblog.com/catch-go-bugs-that-fuzzing-misses-with-gemini-and-a-constraint-solver/"
-  },
-  {
-    "type": "article",
-    "title": "How Agent Anomaly Detection scores on benchmarks we didn't write",
-    "desc": "Agent Anomaly Detection (AAD) provides asynchronous, low-latency monitoring for AI agents by analyzing OpenTelemetry traces and logs to flag goal hijacks and tool misuse. Tested across five public security benchmarks, AAD successfully caught 87% of harmful instructions carried out by agents without adding runtime latency. Developers can integrate AAD alongside semantic governance and strict tool limits as part of a defense-in-depth strategy to secure agentic applications.",
-    "author": "Google for Developers",
-    "role": "Developers Blog",
-    "date": "2026-11-12",
-    "dateApproximate": false,
-    "tags": [
-      "Google for Developers Blog"
-    ],
-    "url": "https://developers.googleblog.com/how-agent-anomaly-detection-scores-on-benchmarks-we-didnt-write/"
-  },
-  {
-    "type": "article",
-    "title": "A2UI 1.0: Build delightful, fast, reliable, agentic experiences",
-    "desc": "A2UI 1.0 is an open protocol for generative UI that enables AI agents to render interactive, native screens across web, mobile, and desktop applications. Developers can leverage open-source renderer SDKs—including React, Angular, Lit, Flutter, SwiftUI, and Jetpack Compose—alongside agent SDKs for Python, TypeScript, and Dart. The release introduces bidirectional function calls, swappable inference formats, and secure data binding to help teams seamlessly integrate generative UI into their product stacks.",
-    "author": "Google for Developers",
-    "role": "Developers Blog",
-    "date": "2026-11-11",
-    "dateApproximate": false,
-    "tags": [
-      "Google for Developers Blog"
-    ],
-    "url": "https://developers.googleblog.com/a2ui-10-build-delightful-fast-reliable-agentic-experiences/"
-  },
-  {
-    "type": "article",
-    "title": "On-Device Speech Recognition and Text-to-Speech in Google AI Edge Gallery",
-    "desc": "Google AI Edge Gallery now supports on-device, offline Automatic Speech Recognition (ASR) and Text-to-Speech (TTS) capabilities for building developer-friendly voice applications. Developers can leverage ML Kit for optimized Android performance, or use MediaPipe Tasks and LiteRT for cross-platform open-weight model integration. This local pipeline seamlessly pairs lightweight speech models with on-device small language models like Gemini Nano and Gemma 4 to enable real-time streaming transcription and low-latency synthesis.",
-    "author": "Google for Developers",
-    "role": "Developers Blog",
-    "date": "2026-11-10",
-    "dateApproximate": false,
-    "tags": [
-      "Google for Developers Blog"
-    ],
-    "url": "https://developers.googleblog.com/on-device-speech-recognition-and-text-to-speech-in-google-ai-edge-gallery/"
   }
 ]
