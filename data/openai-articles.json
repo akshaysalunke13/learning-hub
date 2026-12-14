@@ -1,6 +1,227 @@
 [
   {
     "type": "article",
+    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "desc": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-12-14",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/index/norad-tracks-santa-2026"
+  },
+  {
+    "type": "article",
+    "title": "Meet Skydive",
+    "desc": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-12-14",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/index/meet-skydive"
+  },
+  {
+    "type": "article",
+    "title": "Preserving human understanding in the age of superintelligence",
+    "desc": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-12-14",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/index/preserving-human-understanding"
+  },
+  {
+    "type": "article",
+    "title": "Is insurance the answer?",
+    "desc": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-12-14",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/index/is-insurance-the-answer"
+  },
+  {
+    "type": "article",
+    "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+    "desc": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-12-14",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex"
+  },
+  {
+    "type": "article",
+    "title": "Introducing GPT‑6.3 Astra",
+    "desc": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-12-11",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+  },
+  {
+    "type": "article",
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "desc": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-12-11",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+  },
+  {
+    "type": "article",
+    "title": "Investing in San Francisco",
+    "desc": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-12-10",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/index/investing-in-san-francisco-housing"
+  },
+  {
+    "type": "article",
+    "title": "Honoring human rights defenders",
+    "desc": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-12-10",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/index/honoring-human-rights-defenders"
+  },
+  {
+    "type": "article",
+    "title": "Additional privacy information for Australian users",
+    "desc": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-12-10",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/policies/au-privacy-information"
+  },
+  {
+    "type": "article",
+    "title": "Reconstructing molecular structures with AI",
+    "desc": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-12-10",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+  },
+  {
+    "type": "article",
+    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "desc": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-12-09",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/index/violence-interventions-in-chatgpt"
+  },
+  {
+    "type": "article",
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "desc": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-12-09",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+  },
+  {
+    "type": "article",
+    "title": "How much water and electricity does AI use?",
+    "desc": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-12-09",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use"
+  },
+  {
+    "type": "article",
+    "title": "Scaling a coordinated response to critical vulnerabilities",
+    "desc": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-12-08",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/index/vulnerability-response-with-ai"
+  },
+  {
+    "type": "article",
+    "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "desc": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-12-08",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex"
+  },
+  {
+    "type": "article",
+    "title": "Millennium expands access to OpenAI models and expertise",
+    "desc": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+    "author": "OpenAI",
+    "role": "News",
+    "date": "2026-12-08",
+    "dateApproximate": false,
+    "tags": [
+      "OpenAI News"
+    ],
+    "url": "https://openai.com/index/millennium-expands-openai-access"
+  },
+  {
+    "type": "article",
     "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
     "desc": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
     "author": "OpenAI",
@@ -141,226 +362,5 @@
       "OpenAI News"
     ],
     "url": "https://openai.com/business/customer-stories/godaddy"
-  },
-  {
-    "type": "article",
-    "title": "Momentic builds software tests that adapt as products change",
-    "desc": "Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-12-02",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/business/customer-stories/momentic"
-  },
-  {
-    "type": "article",
-    "title": "Bringing dots to more people in ChatGPT",
-    "desc": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-12-02",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
-  },
-  {
-    "type": "article",
-    "title": "OpenAI and AWS expand partnership at re:Invent",
-    "desc": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-12-01",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/index/openai-aws-reinvent-2026"
-  },
-  {
-    "type": "article",
-    "title": "Netomi unlocks the agentic web for the enterprise",
-    "desc": "Netomi’s Agentic Digital Experience Studio uses OpenAI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-11-30",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/business/customer-stories/netomi-2026"
-  },
-  {
-    "type": "article",
-    "title": "People must remain in control of the future",
-    "desc": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-11-30",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
-  },
-  {
-    "type": "article",
-    "title": "Smart Biz iT builds a cyber coach for small businesses with dots",
-    "desc": "Founder Shawn Thornton’s dot coordinates tasks and follow-ups and catches issues, helping his small team serve clients while developing SecuriNav.",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-11-30",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/business/customer-stories/smart-biz-it-dots"
-  },
-  {
-    "type": "article",
-    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-    "desc": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-11-24",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
-  },
-  {
-    "type": "article",
-    "title": "Searching for distant planets with Astra",
-    "desc": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-11-24",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/index/searching-for-distant-planets-with-astra"
-  },
-  {
-    "type": "article",
-    "title": "How iFood scales coding agents across 15,000 repositories",
-    "desc": "",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-11-24",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/business/customer-stories/ifood"
-  },
-  {
-    "type": "article",
-    "title": "Clay helps sales teams win with Codex and ChatGPT",
-    "desc": "ChatGPT and Codex integrations help Clay’s users research deals and turn data into go-to-market plays, with GPT-6 models handling the reasoning.",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-11-24",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/business/customer-stories/clay-plugins-openai"
-  },
-  {
-    "type": "article",
-    "title": "How Intentful uses dots to make more time for growth",
-    "desc": "Marina Petrova’s dot Aria helps research websites and build proposals, while proactively flagging messages and resolving issues.",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-11-24",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/business/customer-stories/intentful-dots"
-  },
-  {
-    "type": "article",
-    "title": "OpenAI and Cisco introduce Shirudo",
-    "desc": "OpenAI and Cisco introduce Shirudo, an open-source runtime for Linux. It helps teams protect running systems while they roll out patches.",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-11-23",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/index/introducing-shirudo"
-  },
-  {
-    "type": "article",
-    "title": "Connected intelligence for in-house legal",
-    "desc": "Watch OpenAI’s Stacey Wang and Craig Bruney, Mary O’Carroll of LECG, and Cooley’s Richard Segal explore how AI can help in-house legal teams connect business context, build reusable workflows and get more from outside co",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-11-23",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/business/learn/connected-intelligence-for-in-house-legal"
-  },
-  {
-    "type": "article",
-    "title": "Richpanel helps companies automate 50% of support in 30 days",
-    "desc": "Richpanel uses GPT-6 Astra and GPT-6.1 Sol to equip its AI support agents with tools and procedures, and GPT-6 Luna for their conversations.",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-11-23",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/business/customer-stories/richpanel-ai-customer-support"
-  },
-  {
-    "type": "article",
-    "title": "Perplexity and Intelligence",
-    "desc": "How perplexity measures progress in AI models, and why it could help developers establish a shared approach to evaluating emerging capabilities.",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-11-22",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/index/perplexity-and-intelligence"
-  },
-  {
-    "type": "article",
-    "title": "Combatting adversarial distillation",
-    "desc": "OpenAI’s layered approach to adversarial distillation combines model training, safeguards, detection, and enforcement to protect against capability extraction.",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-11-20",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/index/combatting-adversarial-distillation"
-  },
-  {
-    "type": "article",
-    "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-    "desc": "Hebbia tested GPT-6 Astra for financial research. Its prerelease evaluations found gains in source coverage, citation relevance, and presentation quality.",
-    "author": "OpenAI",
-    "role": "News",
-    "date": "2026-11-20",
-    "dateApproximate": false,
-    "tags": [
-      "OpenAI News"
-    ],
-    "url": "https://openai.com/business/customer-stories/hebbia"
   }
 ]

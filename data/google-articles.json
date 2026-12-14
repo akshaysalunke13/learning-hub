@@ -1,8 +1,112 @@
 [
   {
     "type": "article",
+    "title": "Tuning evaluation metrics to your agent's domain",
+    "desc": "Built-in AutoRaters give you zero-setup triage across simulated and production agent traces, but hill-climbing prompt, tool, and harness fixes needs metrics tuned to your domain rules. This walkthrough shows how to inspect failing sessions with an open-source coding-agent skill, implement deterministic trace checks and multi-step judges in Gemini platform Evaluation Service, calibrate against human labels, and register pinned metric resources.",
+    "author": "Google for Developers",
+    "role": "Developers Blog",
+    "date": "2026-12-14",
+    "dateApproximate": false,
+    "tags": [
+      "Google for Developers Blog"
+    ],
+    "url": "https://developers.googleblog.com/tuning-evaluation-metrics-to-your-agents-domain/"
+  },
+  {
+    "type": "article",
+    "title": "Discovery with trust: How we are connecting the agentic web with ARD and AI Catalog",
+    "desc": "Researchers from MIT Media Lab (Project NANDA), Cisco (AGNTCY), and Google have published a joint architecture connecting enterprise AI Catalogs, SMBs, and individual agents using Agentic Resource Discovery (ARD) and verifiable governance.",
+    "author": "Google for Developers",
+    "role": "Developers Blog",
+    "date": "2026-12-14",
+    "dateApproximate": false,
+    "tags": [
+      "Google for Developers Blog"
+    ],
+    "url": "https://developers.googleblog.com/connecting-the-agentic-web-with-ard-and-ai-catalog/"
+  },
+  {
+    "type": "article",
+    "title": "Declare AI agent workloads once and run them from your laptop to Kubernetes with AX",
+    "desc": "An AI agent that runs on your laptop usually needs a second setup on a Kubernetes cluster, because the sandbox, files, network rules, keys, and machine sizes change. This post declares a coding agent as three AX manifests (a Workspace, a Gateway, and a Task), runs it on a local Kubernetes cluster, checks what its sandbox can see, and copies the same manifests to GKE. It follows the previous post, \"Agents are sessions, not requests\", and the reader can hand the example to their coding agent.",
+    "author": "Google for Developers",
+    "role": "Developers Blog",
+    "date": "2026-12-10",
+    "dateApproximate": false,
+    "tags": [
+      "Google for Developers Blog"
+    ],
+    "url": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax/"
+  },
+  {
+    "type": "article",
+    "title": "Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM",
+    "desc": "Agent Development Kit (ADK) for Kotlin 2.0 brings graph-based workflow orchestration to the JVM with an idiomatic Kotlin DSL, typed function nodes, ClassifierNode routing, declarative retries, and human-in-the-loop checkpoints. Alongside workflow graphs, the release includes bidirectional live streaming (Runner.runLive), first-party Claude, OpenAI, and Spring AI adapters, EnvironmentToolset, OpenTelemetry tracing, and Dev UI graph visualization.",
+    "author": "Google for Developers",
+    "role": "Developers Blog",
+    "date": "2026-12-09",
+    "dateApproximate": false,
+    "tags": [
+      "Google for Developers Blog"
+    ],
+    "url": "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/"
+  },
+  {
+    "type": "article",
+    "title": "Securing machine-to-machine access to Gemini Enterprise agents",
+    "desc": "This post explains how to secure machine-to-machine access to Gemini Enterprise agents using a two-layer Cloud IAM architecture to enforce least-privilege isolation. It outlines three keyless authentication patterns—Direct Google Identity, Direct Workload Identity Federation (WIF), and WIF with Service Account impersonation—allowing developers to restrict programmatic callers without relying on static keys. Practical code samples and verification scripts are available via the companion GitHub repository.",
+    "author": "Google for Developers",
+    "role": "Developers Blog",
+    "date": "2026-12-08",
+    "dateApproximate": false,
+    "tags": [
+      "Google for Developers Blog"
+    ],
+    "url": "https://developers.googleblog.com/securing-machine-to-machine-access-to-gemini-enterprise-agents/"
+  },
+  {
+    "type": "article",
+    "title": "Optimizing Splash Attention with JAX and XLA on Ironwood (TPU v7x)",
+    "desc": "This post explores how to optimize Splash Attention on Ironwood (TPU v7x) using standard JAX primitives and targeted XLA compiler co-design instead of custom low-level kernels. By leveraging declarative layout constraints, user-guided fusions, and multi-buffering, we achieved up to a 1.10x speedup over specialized kernels on benchmark MHA configurations and a 1.15x geomean speedup across 20 attention workloads.",
+    "author": "Google for Developers",
+    "role": "Developers Blog",
+    "date": "2026-12-08",
+    "dateApproximate": false,
+    "tags": [
+      "Google for Developers Blog"
+    ],
+    "url": "https://developers.googleblog.com/optimizing-splash-attention-with-jax-and-xla-on-ironwood-tpu-v7x/"
+  },
+  {
+    "type": "article",
+    "title": "Bringing Health AI to the Edge with MedGemma 2",
+    "desc": "MedGemma 2 E4B is now available for Google AI Edge, enabling developers to run multimodal, tool-enabled health AI models 100% offline with mixed-precision INT4 quantization (~4–5 GB active RAM). Developers can quickly prototype using pre-converted .litertlm checkpoints via LiteRT-LM or fine-tune and convert custom weights across mobile, desktop, and web environments. Additionally, a new Biosafety Docs Demo showcases on-device RAG using EmbeddingGemma 2 for verifiable, line-level document citations.",
+    "author": "Google for Developers",
+    "role": "Developers Blog",
+    "date": "2026-12-08",
+    "dateApproximate": false,
+    "tags": [
+      "Google for Developers Blog"
+    ],
+    "url": "https://developers.googleblog.com/bringing-health-ai-to-the-edge-with-medgemma-2/"
+  },
+  {
+    "type": "article",
+    "title": "On-device structured decisions in Google AI Edge Gallery",
+    "desc": "Discover how to run single-pass, on-device structured decisions (Boolean, Choice, and Score) in milliseconds using ML Kit and MediaPipe Tasks. Explore real-time AI Dino Run and Photo Check interactive showcases in Google AI Edge Gallery to evaluate decisions offline without per-token cloud costs. Build fast, calibrated local AI logic into your Android, iOS, web, and desktop applications today.",
+    "author": "Google for Developers",
+    "role": "Developers Blog",
+    "date": "2026-12-08",
+    "dateApproximate": false,
+    "tags": [
+      "Google for Developers Blog"
+    ],
+    "url": "https://developers.googleblog.com/on-device-structured-decisions-in-google-ai-edge-gallery/"
+  },
+  {
+    "type": "article",
     "title": "Longitudinal simulations for evaluating AI health agents",
-    "desc": "Testing personal AI agents across simulated weeks and months with stateful simulated users and agentic judges.<br>Meta description: Learn how we evaluate personal AI health agents across simulated weeks and months using virtual clocks, stateful simulated personas, and code-blind agentic judges.",
+    "desc": "This post explores an evaluation framework for personal AI health agents that runs unmodified production code across simulated weeks and months using virtual clocks and stateful simulated users. Developers can leverage code-blind agentic judges guided by product guidelines to audit multi-week agent behavior, catch complex regressions, and link findings directly to saved timeline snapshots.",
     "author": "Google for Developers",
     "role": "Developers Blog",
     "date": "2026-12-07",
@@ -79,19 +183,6 @@
   },
   {
     "type": "article",
-    "title": "Agent Anomaly Detection: Safeguarding agents across other clouds",
-    "desc": "Agent Anomaly Detection now monitors ADK agents running across AWS, Azure, or on-premises by analyzing their traces and logs in your Google Cloud project. By ingesting OpenTelemetry-formatted data through the Telemetry API, it evaluates full conversations for behavioral drift without needing access to the agent's underlying runtime. This enables security teams to detect risks like rogue behaviors, tool misuse, and resource exhaustion across multi-cloud environments.",
-    "author": "Google for Developers",
-    "role": "Developers Blog",
-    "date": "2026-11-20",
-    "dateApproximate": false,
-    "tags": [
-      "Google for Developers Blog"
-    ],
-    "url": "https://developers.googleblog.com/agent-anomaly-detection-safeguarding-agents-across-other-clouds/"
-  },
-  {
-    "type": "article",
     "title": "How to securely connect internal Cloud Run MCP servers to Gemini Enterprise",
     "desc": "How to connect Gemini Enterprise privately to internal StreamableHTTP MCP servers on Cloud Run using Egress Agent Gateway, Private Service Connect, FQDN-scoped Private Cloud DNS, and dual-header OAuth 2.0 authentication.",
     "author": "Google for Developers",
@@ -118,8 +209,8 @@
   },
   {
     "type": "article",
-    "title": "Check what your AI agents do before they do it, with Semantic governance policies",
-    "desc": "Semantic governance policies enable developers to govern AI agents by evaluating every proposed tool call inline before execution. Operating via Agent Gateway, the policy engine checks each action against user intent and plain-language rules to prevent unauthorized data sharing and prompt injection attacks. Developers can easily attach natural-language constraints to their agents and monitor auditable verdicts through Cloud Logging.",
+    "title": "Agent Anomaly Detection: Safeguarding agents across other clouds",
+    "desc": "Agent Anomaly Detection now monitors ADK agents running across AWS, Azure, or on-premises by analyzing their traces and logs in your Google Cloud project. By ingesting OpenTelemetry-formatted data through the Telemetry API, it evaluates full conversations for behavioral drift without needing access to the agent's underlying runtime. This enables security teams to detect risks like rogue behaviors, tool misuse, and resource exhaustion across multi-cloud environments.",
     "author": "Google for Developers",
     "role": "Developers Blog",
     "date": "2026-11-20",
@@ -127,97 +218,6 @@
     "tags": [
       "Google for Developers Blog"
     ],
-    "url": "https://developers.googleblog.com/check-what-your-ai-agents-do-before-they-do-it-with-semantic-governance-policies/"
-  },
-  {
-    "type": "article",
-    "title": "Multi-Turn Agentic Reinforcement Learning with Tunix and Gemma 4 on Google TPUs",
-    "desc": "This post walks developers through training a multi-turn, tool-using LLM agent using Tunix and Gemma 4 on Cloud TPUs. By leveraging agentic Group Relative Policy Optimization (GRPO) and asynchronous vLLM rollouts, the approach significantly improves complex reasoning and tool compliance in interactive environments.",
-    "author": "Google for Developers",
-    "role": "Developers Blog",
-    "date": "2026-11-19",
-    "dateApproximate": false,
-    "tags": [
-      "Google for Developers Blog"
-    ],
-    "url": "https://developers.googleblog.com/multi-turn-agentic-reinforcement-learning-with-tunix-and-gemma-4-on-google-tpus/"
-  },
-  {
-    "type": "article",
-    "title": "Distributed LLM Training Across Metros: Streaming DiLoCo in MaxText",
-    "desc": "Streaming DiLoCo in MaxText enables developers to efficiently train large language models across geographically distributed TPU slices by streaming parameter fragments instead of synchronizing full models at every step. This approach slashes cross-slice communication volume by over 60× and eliminates network stalls, allowing seamless multi-datacenter scaling without degrading model convergence or quality.",
-    "author": "Google for Developers",
-    "role": "Developers Blog",
-    "date": "2026-11-19",
-    "dateApproximate": false,
-    "tags": [
-      "Google for Developers Blog"
-    ],
-    "url": "https://developers.googleblog.com/distributed-llm-training-across-metros-streaming-diloco-in-maxtext/"
-  },
-  {
-    "type": "article",
-    "title": "Build full-stack Android apps with Gemini in Google AI Studio",
-    "desc": "Google AI Studio now lets developers build, test, and ship full-stack Kotlin Android apps from a single prompt—complete with Cloud Firestore, Firebase Authentication, Firebase AI Logic, a faster HD emulator with audio, visual screenshot debugging, and direct publishing to your personal Google Play library.",
-    "author": "Google for Developers",
-    "role": "Developers Blog",
-    "date": "2026-11-17",
-    "dateApproximate": false,
-    "tags": [
-      "Google for Developers Blog"
-    ],
-    "url": "https://developers.googleblog.com/build-full-stack-android-apps-with-gemini-in-google-ai-studio/"
-  },
-  {
-    "type": "article",
-    "title": "Gemini 4 Hydrogen: a faster model for general purpose robotics",
-    "desc": "Google's Gemini 4 Hydrogen brings strong spatial and embodied reasoning capabilities to a fast, efficient model built specifically for robotics. To help developers put these capabilities to work, the new Robotics plugin for Google Antigravity transforms the platform into a comprehensive workbench supporting rapid hardware bring-up, MuJoCo simulation, and closed-loop control. Developers can leverage these tools to transition from an unboxed robot arm to a fully functional real-to-sim-to-real application in an afternoon using natural language prompts and day-one support in the google-genai SDKs.",
-    "author": "Google for Developers",
-    "role": "Developers Blog",
-    "date": "2026-11-17",
-    "dateApproximate": false,
-    "tags": [
-      "Google for Developers Blog"
-    ],
-    "url": "https://developers.googleblog.com/gemini-hydrogen-for-robotics/"
-  },
-  {
-    "type": "article",
-    "title": "Securing Your Agents: A Hands-On Guide to Agent Anomaly Detection",
-    "desc": "This guide walks developers through setting up Agent Anomaly Detection on the Gemini Enterprise Agent Platform to monitor AI agent telemetry and catch behavioral risks. It demonstrates how to deploy a sample customer support agent, trigger out-of-scope security findings, and configure proactive alerts using Cloud Monitoring and Security Command Center.",
-    "author": "Google for Developers",
-    "role": "Developers Blog",
-    "date": "2026-11-16",
-    "dateApproximate": false,
-    "tags": [
-      "Google for Developers Blog"
-    ],
-    "url": "https://developers.googleblog.com/securing-your-agents-a-hands-on-guide-to-agent-anomaly-detection/"
-  },
-  {
-    "type": "article",
-    "title": "Agents are sessions, not requests: size GKE node pools for AI agent sessions",
-    "desc": "AI agent sessions remain active and idle for most of the workday, making traditional one-Pod-per-session allocations inefficient for cluster resources. By using open-source tools like Agent Substrate and AX on GKE, developers can park idle sessions in object storage to release compute resources while maintaining session state. This approach optimizes resource utilization and reduces Kubernetes node costs by up to 40%.",
-    "author": "Google for Developers",
-    "role": "Developers Blog",
-    "date": "2026-11-16",
-    "dateApproximate": false,
-    "tags": [
-      "Google for Developers Blog"
-    ],
-    "url": "https://developers.googleblog.com/agents-are-sessions-not-requests-size-gke-node-pools-for-ai-agent-sessions/"
-  },
-  {
-    "type": "article",
-    "title": "TPU Model Design Considerations and Optimization Guide",
-    "desc": "The newly launched AI-Hypercomputer/tpu-codesign guide provides hardware-grounded design rules to help developers maximize performance on TPUs for LLMs and Mixture-of-Experts (MoE) workloads. Key principles include aligning reduction and output dimensions to 256 for systolic arrays, adopting LatentMoE to compress routed token traffic, and mapping parallel axes directly onto physical links.",
-    "author": "Google for Developers",
-    "role": "Developers Blog",
-    "date": "2026-11-16",
-    "dateApproximate": false,
-    "tags": [
-      "Google for Developers Blog"
-    ],
-    "url": "https://developers.googleblog.com/tpu-model-design-considerations-and-optimization-guide/"
+    "url": "https://developers.googleblog.com/agent-anomaly-detection-safeguarding-agents-across-other-clouds/"
   }
 ]

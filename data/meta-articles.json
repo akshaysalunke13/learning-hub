@@ -1,6 +1,19 @@
 [
   {
     "type": "article",
+    "title": "Exploring AI-Assisted Privacy Vulnerability Discovery",
+    "desc": "Part of privacy compliance is continuously testing for privacy vulnerabilities — checking whether implementations meet the privacy requirements they are built against. We’re experimenting with an AI-assisted pipeline that takes our large library of privacy requirements as input, makes them specific enough to test, and tests them against our codebase. By bringing the AI-assisted techniques [...]",
+    "author": "Meta Engineering",
+    "role": "AI Research",
+    "date": "2026-12-14",
+    "dateApproximate": false,
+    "tags": [
+      "Engineering at Meta — AI Research"
+    ],
+    "url": "https://engineering.fb.com/2026/12/14/security/exploring-ai-assisted-privacy-vulnerability-discovery/"
+  },
+  {
+    "type": "article",
     "title": "Catching Bugs Before They Land: JiTTesting’s Human-on-the-Loop Approach at Full Scale",
     "desc": "Over the last year we’ve been sharing our work leveraging large language models to catch bugs on the fly — a novel approach we call Catching Just-in-Time Tests (JiTTests). Now, we’re sharing the results and positive impact we’ve seen with Catching JiTTests deployed into production. Our paper, “Just-in-Time Catching Test Generation at Meta,” fully details [...]",
     "author": "Meta Engineering",
